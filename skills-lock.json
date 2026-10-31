@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "skills": {
+    "requirements-document": {
+      "source": "MarieLynneBlock/arcanum-artifex",
+      "sourceType": "github",
+      "skillPath": "skills/analysis/requirements-document/SKILL.md",
+      "computedHash": "4063c01e6f0625fec7ffb9eda78e2572ba58218396db05eda21027a5db6f539c"
+    }
+  }
+}
